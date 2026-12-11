@@ -3,7 +3,7 @@
 **rstdraw** is a Python 3 / Tkinter implementation of core Rhetorical Structure Theory (RST) annotation tools, based on Mick O'Donnell's classic **RSTTool**. It runs on macOS, Windows, and (hopefully) Linux using only Python's standard library—no third-party packages or compiled binaries required.
 
 * **Author:** Andrew Potter, with Google AI (December 2026)
-* **Support & Bug Reports:** anpotter@icloud.com *(Please direct questions and bug reports regarding rstdraw to Andrew Potter
+* **Support & Bug Reports:** anpotter@icloud.com *(Please direct questions and bug reports regarding rstdraw to Andrew Potter)
 
 ---
 
@@ -28,12 +28,12 @@ This Alpha release focuses on core annotation and tree-building workflows. The f
 * Corpus search / concordancing
 
 
-Platform Support
+## Platform Support
 
 • macOS & Windows: Tested directly on macOS (Apple Silicon) and Windows 11 using standard Python 3 installations (Python 3.10+ with built-in Tkinter).
 
 • Linux (Untested): A run_rstdraw.sh launcher is included, as pure Python 3 and Tkinter should run identically on Linux once the system Tk package (e.g., python3-tk on Debian/Ubuntu) is installed. However, the author does not currently have access to a Linux environment for testing; Linux users are welcome to try it and open an issue or reach out to collaborate on any platform-specific adjustments.
----
+
 
 ## Folder Structure
 
