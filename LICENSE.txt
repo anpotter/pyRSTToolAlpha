@@ -1,0 +1,63 @@
+================================================================================
+rstdraw LICENSE TERMS
+================================================================================
+
+Copyright (c) 2026 Andrew Potter (anpotter@icloud.com)
+
+rstdraw is a new Python 3 / Tkinter implementation based on earlier code by Mick
+O'Donnell's RSTTool. Permission is hereby granted to use, copy, modify, and
+distribute this software and its documentation for any purpose, provided that
+this copyright notice and the original RSTTool license notice below are
+retained in all copies and distributions. No written agreement, license, or
+royalty fee is required.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE. THE AUTHOR HAS NO OBLIGATION TO PROVIDE MAINTENANCE,
+SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+
+For support, questions, or bug reports regarding rstdraw, please contact
+Andrew Potter at anpotter@icloud.com (do not contact Mick O'Donnell regarding
+this implementation).
+
+================================================================================
+ORIGINAL RSTTool LICENSE TERMS (INCLUDED VERBATIM)
+================================================================================
+
+################################################################################
+# RSTTool LICENSE TERMS
+
+This software is copyrighted by the author, Mick O'Donnell.  The
+following terms apply to all files associated with the software unless
+explicitly disclaimed in individual files.
+
+The author hereby grant permission to use, copy and modify
+this software and its documentation for any purpose, provided
+that existing copyright notices are retained in all copies and that this
+notice is included verbatim in any distributions. No written agreement,
+license, or royalty fee is required for any of the authorized uses.
+Modifications to this software may be copyrighted by their authors
+and need not follow the licensing terms described here, provided that
+the new terms are clearly indicated on the first page of each file where
+they apply.
+
+IN NO EVENT SHALL THE AUTHOR OR DISTRIBUTORS BE LIABLE TO ANY PARTY
+FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE, ITS DOCUMENTATION, OR ANY
+DERIVATIVES THEREOF, EVEN IF THE AUTHOR HAS BEEN ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+THE AUTHOR AND DISTRIBUTORS SPECIFICALLY DISCLAIM ANY WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.  THIS SOFTWARE
+IS PROVIDED ON AN "AS IS" BASIS, AND THE AUTHOR AND DISTRIBUTORS HAVE
+NO OBLIGATION TO PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR
+MODIFICATIONS.
+
+  THIS NOTICE MUST NOT BE REMOVED FROM THE SOFTWARE, AND IN THE EVENT
+THAT THE SOFTWARE IS DIVIDED, IT SHOULD BE ATTACHED TO EVERY PART.
+
+##########################################################################
