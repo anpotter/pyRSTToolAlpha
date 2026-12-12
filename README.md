@@ -73,13 +73,13 @@ python3 -m tkinter
 
 ### macOS
 1. Open the `rstdraw` folder in Finder.
-2. Double-click **`run_rstdraw.command`** (or run `./run_rstdraw.command` in Terminal).
-
-   * *First-time macOS note:* If macOS blocks the script because it was downloaded from the internet, right-click (Control-click) `run_rstdraw.command` and choose **Open**, or run `chmod +x run_rstdraw.command` in Terminal.
+2. simply double-click Install_rstdraw.command
+  
+   * *First-time macOS note:* Because the script was downloaded from the internet, macOS will block it on the first try. Click **Done**, open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to `Install_rstdraw.command` *(or open Terminal in the folder and run `bash Install_rstdraw.command`)*.
 
 ### Windows
 1. Open the `rstdraw` folder in File Explorer.
-2. Double-click **`rstdraw.pyw`** (launches directly with no console window), or double-click **`run_rstdraw.bat`**.
+2. o new users simply double-click Install_rstdraw.vbs
 
 ### Linux
 1. Open a terminal in the `rstdraw` directory.

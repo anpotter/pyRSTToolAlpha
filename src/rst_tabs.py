@@ -1,6 +1,7 @@
 from __future__ import annotations
 import difflib  # Add at top of rst_tabs.py
 import re
+from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, simpledialog, ttk
 from typing import Callable, Optional
@@ -62,23 +63,6 @@ class SegmentTab(tk.Frame):
             if nid in self.proj.nodes and self.proj.nodes[nid].text.strip()
         ]
         self.text_wgt.insert("1.0", " //\n".join(parts))
-
-##    def sync_to_project(self) -> None:
-##        raw = self.text_wgt.get("1.0", tk.END).strip()
-##        if not raw:
-##            return
-##        new_segs = [re.sub(r"\s+", " ", s.strip()) for s in raw.split("//") if s.strip()]
-##        old_segs = [self.proj.nodes[nid].text for nid in self.proj.text_nodes if nid in self.proj.nodes]
-##        if new_segs == old_segs:
-##            return
-##        if len(new_segs) == len(self.proj.text_nodes):
-##            for nid, txt in zip(self.proj.text_nodes, new_segs):
-##                self.proj.nodes[nid].text = txt
-##        else:
-##            self.proj.clear_structure()
-##            for txt in new_segs:
-##                self.proj.new_text_node(txt)
-##        self.on_segments_updated()
 
     def sync_to_project(self) -> None:
         raw = self.text_wgt.get("1.0", tk.END).strip()
@@ -224,12 +208,18 @@ class RelationsTab(tk.Frame):
         self.listbox.delete(0, tk.END)
         for rel in self.proj.relations[self.reltype]:
             self.listbox.insert(tk.END, rel)
+            
+    def _default_rel_dir(self) -> str:
+        root = Path(__file__).resolve().parent.parent
+        rel_dir = root / "relation-sets"
+        return str(rel_dir if rel_dir.is_dir() else root)
 
     def _load_rels(self) -> None:
         path = filedialog.askopenfilename(
-            title="Load Relations File",
-            filetypes=[("Relations Files", "*.rels *.rel *.txt"), ("All Files", "*.*")],
-            parent=self,
+        title="Load Relations File",
+        initialdir=self._default_rel_dir(),
+        filetypes=[("Relations Files", "*.rels *.rel *.txt"), ("All Files", "*.*")],
+        parent=self,
         )
         if not path:
             return
@@ -252,10 +242,11 @@ class RelationsTab(tk.Frame):
 
     def _save_rels_as(self) -> None:
         path = filedialog.asksaveasfilename(
-            title="Save Relations File",
-            defaultextension=".rel",
-            filetypes=[("Relations Files", "*.rel *.rels *.txt"), ("All Files", "*.*")],
-            parent=self,
+        title="Save Relations File",
+        initialdir=self._default_rel_dir(),
+        defaultextension=".rel",
+        filetypes=[("Relations Files", "*.rel *.rels *.txt"), ("All Files", "*.*")],
+        parent=self,
         )
         if not path:
             return
@@ -264,6 +255,47 @@ class RelationsTab(tk.Frame):
             self.on_relations_changed()
         except Exception as exc:
             messagebox.showerror("Save Relations Error", f"Could not save relations:\n{exc}", parent=self)
+
+
+##    def _load_rels(self) -> None:
+##        path = filedialog.askopenfilename(
+##            title="Load Relations File",
+##            filetypes=[("Relations Files", "*.rels *.rel *.txt"), ("All Files", "*.*")],
+##            parent=self,
+##        )
+##        if not path:
+##            return
+##        try:
+##            load_relations_master(self.proj, path)
+##            self.refresh()
+##            self.on_relations_changed()
+##        except Exception as exc:
+##            messagebox.showerror("Load Relations Error", f"Could not load relations:\n{exc}", parent=self)
+##
+##    def _save_rels(self) -> None:
+##        if not self.proj.relations_file:
+##            self._save_rels_as()
+##            return
+##        try:
+##            save_relations_master(self.proj, self.proj.relations_file)
+##            self.on_relations_changed()
+##        except Exception as exc:
+##            messagebox.showerror("Save Relations Error", f"Could not save relations:\n{exc}", parent=self)
+##
+##    def _save_rels_as(self) -> None:
+##        path = filedialog.asksaveasfilename(
+##            title="Save Relations File",
+##            defaultextension=".rel",
+##            filetypes=[("Relations Files", "*.rel *.rels *.txt"), ("All Files", "*.*")],
+##            parent=self,
+##        )
+##        if not path:
+##            return
+##        try:
+##            save_relations_master(self.proj, path)
+##            self.on_relations_changed()
+##        except Exception as exc:
+##            messagebox.showerror("Save Relations Error", f"Could not save relations:\n{exc}", parent=self)
 
     def _add_rel(self) -> None:
         raw = simpledialog.askstring("Add Relation", "Type in name of relation:", parent=self)

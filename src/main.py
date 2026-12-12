@@ -147,7 +147,6 @@ class RSTToolMainWindow(tk.Tk):
             "Andrew Potter, with Google AI\n"
             "anpotter@icloud.com\n\n"
             "A Python 3 / Tkinter implementation based on Mick O'Donnell's RSTTool, supporting core Rhetorical Structure Theory (RST) segmentation, tree structuring, relation editing, statistics, and .rs3 / .rel file I/O.\n\n"
-            "Note: Some classic RSTTool features (such as schemas, PostScript export, and corpus search) are omitted in this version.\n\n"
             "For bug reports, questions, or support regarding rstdraw, please contact Andrew Potter at anpotter@icloud.com."
         )
 
@@ -240,7 +239,6 @@ class RSTToolMainWindow(tk.Tk):
         path = filedialog.askopenfilename(
             title="Load RST",
             initialdir=self._default_dir(),
-#            filetypes=[("RST Files", "*.rs3 *.rs2 *.xml"), ("All Files", "*.*")],
             filetypes=[("RST Files", "*.rs3 *.rst *.rs2 *.xml"), ("All Files", "*.*")],
             parent=self,
         )

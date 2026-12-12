@@ -6,7 +6,6 @@ from rst_state import RSTProject
 
 
 class RSTStructurerCanvas(tk.Frame):
-    """Faithful port of Mick O'Donnell's Layout.tcl, Draw.tcl, Structurer.tcl, and Enter.tcl."""
 
     def __init__(
         self,
